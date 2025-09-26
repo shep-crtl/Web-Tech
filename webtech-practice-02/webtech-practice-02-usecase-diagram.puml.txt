@@ -1,0 +1,41 @@
+@startuml
+' Shepherd Adiko
+' 21 Sept 2025
+' Use case
+left to right direction
+actor "Faculty Intern" as FI
+actor "Student" as STD
+
+package "course management"{
+usecase "Create Course" as UC1
+usecase "Add Students" as UC2
+usecase "Approve Join Requests" as UC3
+}
+
+package "Session Management"{
+usecase "Create Session" as UC4
+usecase "Mark Attendance" as UC5
+}
+
+package "Reports" {
+usecase "View Reports " as UC6
+}
+usecase "Login/Logout" as UC7
+usecase "Join Course" as UC8 
+usecase "Mark Own Attendance" as UC9
+usecase "View Own reports" as  UC10
+
+FI --> UC1
+FI --> UC2
+FI --> UC3
+FI --> UC4
+FI --> UC5
+FI --> UC6
+FI --> UC7
+
+STD --> UC7
+STD --> UC8
+STD --> UC9
+STD --> UC10
+
+@enduml

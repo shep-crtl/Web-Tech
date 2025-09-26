@@ -1,0 +1,46 @@
+@startuml
+' Shepherd Adiko
+' 21 September 2025 
+' Class diagram for Attendance Manager
+
+class Users {
+  user_ID
+  name
+  email
+  role
+  password
+}
+
+class Courses {
+  course_ID
+  name
+  teacherID
+}
+
+class FIs {
+  fi_ID
+  courseID
+}
+
+class Students {
+  student_ID
+  course_ID
+  status
+}
+
+class Sessions {
+  session_ID
+  course_ID
+  date
+  code
+}
+
+class Attendance {
+  attendance_ID
+  session_ID
+  student_ID
+  status
+}
+
+
+@enduml

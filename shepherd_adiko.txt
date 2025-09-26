@@ -1,0 +1,7 @@
+Name: Shepherd Adiko Makafui Anti-Ama
+Email: shepherd.adiko@ashesi.edu.gh
+Date: 12th September 2025
+Assignment: Internet Organizations and Networking Models: ITU, IETF, OSI & TCP/IP
+
+
+OSI Model, which stands for Open Systems Interconnection, is a conceptual framework for how applications communicate over a network. It comprises seven layers: physical, data link, network, transport, session, presentation, and application. TCP/IP, which stands for Transmission Control Protocol and Internet Protocol, is also a layered reference model but comprises four layers: the network access layer, the internet layer, the transport layer, and the application layer. I prefer TCP/IP because it is not purely theoretical, it is simplified, and it is the basis of the modern Internet.

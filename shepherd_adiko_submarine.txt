@@ -1,0 +1,6 @@
+Name: Shepherd Adiko Makafui Anti-Ama
+Email: shepherd.adiko@ashesi.edu.gh
+Date: 12th September 2025
+Assignment: Global Connectivity and the OSI Model: The Role of Submarine Fiber Cables
+
+From the readings, I can understand that even though the OSI model explains how networks work, the Internet largely depends on physical infrastructure like submarine fiber cables, which carry most global communication. The impact is felt almost immediately when they are damaged, with examples such as the recent breaks in the Red Sea and off Africa. Businesses, cloud services, and the daily internet suffer greatly. This shows how delicate these systems are and why we need to enhance their resilience to prevent such threats to our daily lives. 

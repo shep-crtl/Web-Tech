@@ -1,0 +1,6 @@
+Shepherd Adiko
+shepherd.adiko@ashesi.edu.gh
+
+The waterfall model's most notable feature is how well-organized and predictable it is.  From requirements to maintenance, its step-by-step processes guarantee that everyone is aware of what has to be done when.  In addition to keeping costs down, this emphasis on early, thorough documentation and design makes it simple for new team members to catch up in the event that important project professionals depart.
+
+ The agile methodology's flexibility and emphasis on quick, iterative development are its most intriguing features.  Agile teams can continuously adjust to shifting business needs since they operate in short bursts.  Constant communication, teamwork, and stakeholder involvement are key components of this strategy, which helps identify flaws early and creates a more transparent and productive workplace.

@@ -1,0 +1,34 @@
+@startuml
+' Shepherd Adiko, 
+'21 Sept 2025
+' page-flow diagram for Attendance Manager
+
+skinparam linetype ortho
+
+class "Landing Page" as Landing
+class "Login Page" as Login
+class "Signup Page" as Signup
+class "Teacher Dashboard" as Teacher
+class "Faculty Intern Dashboard" as FI
+class "Student Dashboard" as Student
+class "Course Details Page" as Course
+class "Session Details Page" as Session
+class "Reports Page" as Reports
+
+Landing --> Login : choose login
+Landing --> Signup : create account
+
+Login --> Teacher : role = Teacher
+Login --> FI : role = Faculty Intern
+Login --> Student : role = Student
+
+Teacher --> Course : select course
+FI --> Course : manage courses
+FI --> Session : manage sessions
+FI --> Reports : view reports
+Student --> Course : join course
+Student --> Session : mark attendance
+Student --> Reports : view attendance
+
+
+@enduml
